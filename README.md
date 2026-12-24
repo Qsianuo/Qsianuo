@@ -11,7 +11,6 @@
 ![YOLO](https://img.shields.io/badge/YOLO-Computer%20Vision-8B5CF6?style=flat-square)
 ![OpenVINO](https://img.shields.io/badge/OpenVINO-Inference-0071C5?style=flat-square&logo=intel&logoColor=white)
 ![ROCm](https://img.shields.io/badge/AMD-ROCm-ED1C24?style=flat-square&logo=amd&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 [![Email](https://img.shields.io/badge/Email-Qs2037915574%40outlook.com-0E7C86?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:Qs2037915574@outlook.com)
 
 **专注 AI 应用工程：机器视觉成像方案 · 本地实时语音转写 · INT8 量化与 AMD 平台推理加速。**
